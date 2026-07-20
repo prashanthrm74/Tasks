@@ -1,8 +1,5 @@
-
 const AppRouter = () => {
-  return (
-    <div>AppRouter</div>
-  )
-}
+  return <div>AppRouter</div>;
+};
 
-export default AppRouter
+export default AppRouter;
