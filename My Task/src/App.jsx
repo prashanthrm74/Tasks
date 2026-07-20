@@ -1,7 +1,11 @@
+import AppRouter from "./components/AppRouter"
 
-
-export const App = () => {
+const App = () => {
   return (
-    <div>App</div>
+  <>
+  <AppRouter/>
+  </>
   )
 }
+
+export default App
